@@ -1,5 +1,5 @@
 ---
-title: What is Apple doing in the AI race?
+title: Apple is winning the AI race by not racing it
 author:
   - Guilherme Saliba
 source: https://guisaliba.github.io/blog/2026/12/21/what-is-apple-doing-in-the-ai-race/
