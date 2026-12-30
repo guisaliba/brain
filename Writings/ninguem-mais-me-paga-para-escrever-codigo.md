@@ -31,7 +31,7 @@ Passei por três empregos só em 2026. Uma das mudanças aumentou o meu salário
 
 ## De onde eu estou falando
 
-Tenho 24 anos, faço Sistemas de Informação numa faculdade particular e sou desenvolvedor pleno. Não me chamo de engenheiro porque não tenho o diploma, e aqui no Brasil [esse título é reservado por lei](https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5194-24-dezembro-1966-364675-norma-pl.html). O mercado chama todo mundo de engenheiro de software e eu não vejo problema nisso, só não acho que se aplica a mim.
+Tenho 24 anos, faço Sistemas de Informação numa faculdade particular e sou desenvolvedor pleno. Não me chamo de engenheiro porque não tenho o diploma, e aqui no Brasil [esse título é reservado por lei](https://legis.senado.leg.br/norma/547056/publicacao/15758786). O mercado chama todo mundo de engenheiro de software e eu não vejo problema nisso, só não acho que se aplica a mim.
 
 Também trabalho construindo uma plataforma de agentes. Guarda essa informação, porque ela me complica mais para frente.
 
