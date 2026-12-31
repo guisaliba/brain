@@ -13,7 +13,7 @@ created: 2026-12-30
 ---
 ## TL;DR
 
-Em 2027, a maioria dos desenvolvedores no Brasil vai ter menos poder de barganha do que teve em 2026. Escrever código deixou de ser a parte escassa do trabalho. O que as empresas vão pagar é alguém que entenda o que os agentes fizeram e responda quando der errado, e elas precisam de menos gente para isso. Desenvolvedores vão virar *product engineers*, consultores vão virar FDEs, QA vai perder espaço, produto vai sair na frente e o Scrum Master vai deixar de ser contratado em empresa nova.
+Em 2027, o trabalho de quase todo mundo que trabalha com software no Brasil vai mudar, e a maioria dos desenvolvedores vai ter menos poder de barganha do que teve em 2026. Escrever código deixou de ser a parte escassa do trabalho. O que as empresas vão pagar é alguém que entenda o que os agentes fizeram e responda quando der errado, e elas precisam de menos gente para isso. Desenvolvedores vão virar *product engineers*, consultores vão virar FDEs, QA vai perder espaço, produto vai sair na frente e o Scrum Master vai deixar de ser contratado em empresa nova.
 
 ---
 
