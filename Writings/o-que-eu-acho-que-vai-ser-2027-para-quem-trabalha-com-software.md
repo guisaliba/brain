@@ -1,5 +1,5 @@
 ---
-title: O que eu acho que vai ser 2027 para quem desenvolve software
+title: O que eu acho que vai ser 2027 para quem trabalha com software
 author:
   - Guilherme Saliba
 description: Sete previsões para 2027 sobre desenvolvedores, FDEs, QA, produto e agilidade no Brasil, com os dados de 2026 que sustentam cada uma.
