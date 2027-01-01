@@ -8,7 +8,7 @@ tags:
   - AI
   - economy
 lang: pt-BR
-reading_time: 23
+reading_time: 15
 cover_image: https://guisaliba.github.io/assets/images/covers/what-2027-will-be-for-people-who-work-with-software.jpg
 created: 2026-12-30
 published: 2026-12-31
