@@ -2,14 +2,16 @@
 title: O que eu acho que vai ser 2027 para quem trabalha com software
 author:
   - Guilherme Saliba
+source: https://guisaliba.github.io/pt-br/blog/2026/12/31/o-que-eu-acho-que-vai-ser-2027-para-quem-trabalha-com-software/
 description: Sete previsões para 2027 sobre desenvolvedores, FDEs, QA, produto e agilidade no Brasil, com os dados de 2026 que sustentam cada uma.
 tags:
   - AI
   - economy
 lang: pt-BR
-status: draft
 reading_time: 20
+cover_image: https://guisaliba.github.io/assets/images/covers/what-2027-will-be-for-people-who-work-with-software.jpg
 created: 2026-12-30
+published: 2026-12-31
 ---
 ## TL;DR
 
